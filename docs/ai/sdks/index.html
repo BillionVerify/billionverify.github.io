@@ -312,7 +312,7 @@
 <span class="line"><span style="color:#FF7B72">    return</span><span style="color:#E6EDF3"> data;</span></span>
 <span class="line"><span style="color:#E6EDF3">  },</span></span>
 <span class="line"><span style="color:#E6EDF3">};</span></span></code></pre>
-<p>To see what the tool should return, compare it with <a href="https://billionverify.com/email-checker">the BillionVerify Email Checker page</a> for the same address.</p>
+<p>To see what the tool should return for the format, domain and disposable checks, compare it with <a href="https://billionverify.com/email-checker">BillionVerify’s validity checker</a> for the same address.</p>
 <h2 id="best-practices">Best Practices</h2>
 <h3 id="1-error-handling">1. Error Handling</h3>
 <p>Always handle API errors gracefully in your tools:</p>
@@ -400,7 +400,7 @@
 <span class="line"><span style="color:#E6EDF3">  cache.</span><span style="color:#D2A8FF">set</span><span style="color:#E6EDF3">(email, { result, timestamp: Date.</span><span style="color:#D2A8FF">now</span><span style="color:#E6EDF3">() });</span></span>
 <span class="line"><span style="color:#FF7B72">  return</span><span style="color:#E6EDF3"> result;</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
-<p>When you test the cache, <a href="https://billionverify.com/email-verifier">verify a sign-up address by hand</a> first so you know what the cached value should look like.</p>
+<p>When you test the cache, <a href="https://billionverify.com/email-checker">check a batch of sign-ups</a> in the free checker first so you know which flags to expect.</p>
 <h2 id="next-steps">Next Steps</h2>
 <ul>
 <li><a href="/docs/ai/sdks/vercel-ai-sdk/">Vercel AI SDK</a>: Get started with Vercel AI SDK</li>

@@ -244,7 +244,7 @@
 </blockquote>
 <p><strong>Source code:</strong> <a href="https://github.com/BillionVerify/billionverify-node">github.com/BillionVerify/billionverify-node</a></p>
 <p>The TypeScript SDK is the Node.js SDK. It is written in TypeScript and ships its own type definitions, so there is nothing extra to install.</p>
-<p>For a quick look at the risk flags on one address, use the <a href="https://billionverify.com/email-checker">email risk checker</a> on the website.</p>
+<p>For a quick look at the disposable and role flags, use the <a href="https://billionverify.com/email-checker">email risk checker</a> on the website.</p>
 <blockquote>
 <p>The TypeScript SDK shares the same package as the Node.js SDK. It requires Node.js 18 or later.</p>
 </blockquote>
@@ -266,7 +266,7 @@
 <span class="line"><span style="color:#E6EDF3">console.</span><span style="color:#D2A8FF">log</span><span style="color:#E6EDF3">(result.status); </span><span style="color:#8B949E">// Type: 'valid' | 'invalid' | 'unknown' | 'risky' | 'disposable' | 'catchall' | 'role'</span></span></code></pre>
 <h2 id="type-definitions">Type Definitions</h2>
 <p>The package exports these types: <code>BillionVerifyConfig</code>, <code>VerifyOptions</code>, <code>VerifyResponse</code>, <code>VerificationStatus</code>, <code>DomainReputation</code>, <code>BatchVerifyOptions</code>, <code>BatchVerifyResponse</code>, <code>BatchVerifyResultItem</code>, <code>FileUploadOptions</code>, <code>FileUploadResponse</code>, <code>FileJobStatusOptions</code>, <code>FileJobStatusResponse</code>, <code>FileJobResultsOptions</code>, <code>CreditsResponse</code>, <code>WebhookConfig</code>, <code>WebhookEvent</code>, <code>Webhook</code>, <code>WebhookPayload</code>, <code>HealthCheckResponse</code>, <code>ApiError</code> and <code>ApiResponse</code>.</p>
-<p>To see the values behind those types, <a href="https://billionverify.com/email-verifier">verify an address you typed by hand</a> in the free verifier and read its status.</p>
+<p>To see the values behind those types, <a href="https://billionverify.com/email-checker">check an address you typed by hand</a> in the free checker and read its flags.</p>
 <h3 id="client-options">Client Options</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="typescript"><code><span class="line"><span style="color:#FF7B72">interface</span><span style="color:#FFA657"> BillionVerifyConfig</span><span style="color:#E6EDF3"> {</span></span>
 <span class="line"><span style="color:#FFA657">  apiKey</span><span style="color:#FF7B72">:</span><span style="color:#79C0FF"> string</span><span style="color:#E6EDF3">;</span></span>

@@ -240,7 +240,7 @@
       <h1 class="mt-1.5 text-[2.375rem] leading-tight font-extrabold tracking-tight max-sm:text-[2rem]">OpenAI</h1>
       <p class="mt-2 text-sm text-muted">By BillionVerify Team · Last reviewed <time datetime="2026-11-21">November 21, 2026</time></p>
       <div class="prose-bv mt-5"><p>Integrate BillionVerify directly with OpenAI’s function calling API for GPT models.</p>
-<p>For a single address, <a href="https://billionverify.com/email-checker">the checker at billionverify.com</a> gives you a result to compare with your first function call.</p>
+<p>For a reference result to compare with your first function call, use <a href="https://billionverify.com/email-checker">BillionVerify’s free email checker</a>.</p>
 <h2 id="installation">Installation</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">npm</span><span style="color:#A5D6FF"> install</span><span style="color:#A5D6FF"> openai</span></span></code></pre>
 <h2 id="basic-setup">Basic Setup</h2>
@@ -400,7 +400,7 @@
 <span class="line"><span style="color:#E6EDF3">    },</span></span>
 <span class="line"><span style="color:#E6EDF3">  },</span></span>
 <span class="line"><span style="color:#E6EDF3">];</span></span></code></pre>
-<p>You can <a href="https://billionverify.com/email-verifier">check if a mailbox accepts mail</a> by hand with the free single-address verifier, which helps when you test what each tool should return.</p>
+<p>You can <a href="https://billionverify.com/email-checker">check a handful of test addresses by hand</a> in the free checker, which helps when you test what each tool should return. It needs no sign-up.</p>
 <h3 id="with-streaming">With streaming</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="typescript"><code><span class="line"><span style="color:#FF7B72">async</span><span style="color:#FF7B72"> function</span><span style="color:#D2A8FF"> chatStream</span><span style="color:#E6EDF3">(</span><span style="color:#FFA657">userMessage</span><span style="color:#FF7B72">:</span><span style="color:#79C0FF"> string</span><span style="color:#E6EDF3">) {</span></span>
 <span class="line"><span style="color:#FF7B72">  const</span><span style="color:#79C0FF"> messages</span><span style="color:#FF7B72">:</span><span style="color:#FFA657"> OpenAI</span><span style="color:#E6EDF3">.</span><span style="color:#FFA657">ChatCompletionMessageParam</span><span style="color:#E6EDF3">[] </span><span style="color:#FF7B72">=</span><span style="color:#E6EDF3"> [</span></span>

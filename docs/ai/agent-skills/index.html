@@ -248,7 +248,7 @@
 <li>It reports the result in <code>status</code>, and reports domains that accept every address as <code>catchall</code> instead of <code>valid</code></li>
 </ol>
 <p>Running this yourself needs outbound port 25, which many cloud providers restrict. With the API, the checks run on BillionVerify’s servers and your agent only makes an HTTPS call.</p>
-<p>To see what the agent will get back, <a href="https://billionverify.com/email-checker">check an address for disposable and role flags</a> on the website first. It runs a live SMTP check on one address.</p>
+<p>To see what the agent will get back, <a href="https://billionverify.com/email-checker">check an address for disposable and role flags</a> on the website first. The free checker needs no sign-up; the SMTP mailbox check runs in a free account.</p>
 <h2 id="what-are-agent-skills">What are Agent Skills?</h2>
 <p>Agent Skills are modular, reusable components that give AI agents specific capabilities:</p>
 <ul>
@@ -270,7 +270,7 @@
 <li><strong>GitHub</strong>: <a href="https://github.com/BillionVerify/billionverify-skill">github.com/BillionVerify/billionverify-skill</a></li>
 </ul>
 <p>On ChatGPT web and claude.ai, the hosted <a href="/docs/ai/mcp/">MCP server</a> is simpler: it signs in with OAuth and needs no API key.</p>
-<p>If you only want to look at one address yourself, <a href="https://billionverify.com/email-verifier">billionverify.com/email-verifier</a> takes one at a time and needs no API key.</p>
+<p>If you only want to look at some addresses yourself, <a href="https://billionverify.com/email-checker">the free checker on BillionVerify’s site</a> takes up to 1,000 at a time and needs no API key.</p>
 <h2 id="supported-agent-frameworks">Supported Agent Frameworks</h2>
 <p>These are code examples that call the REST API, not packaged plugins.</p>
 <table>

@@ -14,10 +14,9 @@ curl -X POST \
   -d '{"email": "test@example.com"}'
 ```
 
-## Try one address first
+## Try the free checker first
 
-- [BillionVerify Email Checker](https://billionverify.com/email-checker): one address, live SMTP check plus disposable, role and catch-all flags
-- [BillionVerify Email Verifier](https://billionverify.com/email-verifier): one address, proves the mailbox can accept mail
+- [BillionVerify Email Checker](https://billionverify.com/email-checker): free email checker for lists of up to 1,000 addresses that tests format, domain mail records, disposable domains and role names, with no sign-up or credit card needed
 
 ## Sections
 

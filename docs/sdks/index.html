@@ -299,7 +299,7 @@
 <span class="line"></span>
 <span class="line"><span style="color:#8B949E">// With SDK</span></span>
 <span class="line"><span style="color:#FF7B72">const</span><span style="color:#79C0FF"> result</span><span style="color:#FF7B72"> =</span><span style="color:#FF7B72"> await</span><span style="color:#E6EDF3"> client.</span><span style="color:#D2A8FF">verify</span><span style="color:#E6EDF3">(</span><span style="color:#A5D6FF">'user@example.com'</span><span style="color:#E6EDF3">);</span></span></code></pre>
-<p>To see a result before you install anything, use the <a href="https://billionverify.com/email-checker">email address checker</a> with one address.</p>
+<p>To see a result before you install anything, <a href="https://billionverify.com/email-checker">paste an address into the free web checker</a>. It needs no sign-up.</p>
 <h3 id="type-safety">Type Safety</h3>
 <p>The TypeScript, Go and Java SDKs have typed responses, and the Python SDK uses typed dataclasses. The PHP SDK returns plain arrays.</p>
 <h3 id="automatic-retries">Automatic Retries</h3>
@@ -347,7 +347,7 @@
 </tbody>
 </table>
 <p>The webhook signature helper in each SDK signs the request body only, while the API also signs the timestamp. See the webhook section of each SDK page for a working verification snippet.</p>
-<p>For a manual look at one address, <a href="https://billionverify.com/email-verifier">BillionVerify’s mailbox verifier</a> returns the same kind of status and flags.</p>
+<p>To compare a manual check with SDK output, use <a href="https://billionverify.com/email-checker">the checker on BillionVerify’s website</a>, which tests up to 1,000 addresses for format, domain mail records, disposable domains and role names. Mailbox-level SMTP checks need the API or a free account.</p>
 <h2 id="quick-comparison">Quick Comparison</h2>
 <table>
 <thead>

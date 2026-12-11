@@ -50,7 +50,7 @@ For an account you will keep, use a SIM you control. When a site offers an email
 
 The same problem reaches your own forms, and temp mail creates it for email fields. BillionVerify does not rent numbers or receive SMS for anyone. It offers a free phone number validator that checks a number against its country and reports the line type, such as mobile, fixed, VoIP, toll-free or premium. Its page says it cannot tell whether a number is in service or who owns it, so treat line type as one signal.
 
-For email fields, BillionVerify has a free disposable email check. Every account gets 20 free credits on each day you sign in, up to 600 a month. To [confirm an email address is valid](https://billionverify.com/email-verifier) by hand, the free verifier runs a live SMTP check on a single address.
+For email fields, BillionVerify has a free disposable email check. Every account gets 20 free credits on each day you sign in, up to 600 a month. To [check an address's format and domain](https://billionverify.com/email-checker), paste it into the free checker. The SMTP mailbox check needs a free account.
 
 ## Original article
 

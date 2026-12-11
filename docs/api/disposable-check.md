@@ -31,7 +31,7 @@ GET  /verify/disposable?email=user@example.com
 - A malformed address returns a `400` error, not `is_disposable: false`.
 - It only answers whether the domain is on the disposable list. It does not check that the mailbox exists. Use `/verify/single` for that.
 
-This endpoint only reads the disposable list. To [check an address for catch-all risk](https://billionverify.com/email-checker) or to see the role flag next to the disposable flag, use the free checker on the website for one address.
+This endpoint only reads the disposable list. To [see the role flag next to the disposable flag](https://billionverify.com/email-checker), paste addresses into the free checker on the website. Catch-all detection runs in a free account.
 
 ## Response
 
@@ -58,4 +58,4 @@ This endpoint only reads the disposable list. To [check an address for catch-all
 | `is_disposable` | boolean | `true` if the domain is a known disposable provider     |
 | `checked_at`    | string  | UTC timestamp of the check (RFC 3339)                   |
 
-For a quick look at one address with a live SMTP check, [BillionVerify's verification tool](https://billionverify.com/email-verifier) is free to use without signing up.
+For a quick look at a list of addresses, [BillionVerify's paste-and-check page](https://billionverify.com/email-checker) is free to use without signing up.

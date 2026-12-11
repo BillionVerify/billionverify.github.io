@@ -33,7 +33,7 @@ POST /verify/single
 - `force_refresh` defaults to `false`. Set it to `true` only when you need a fresh result. A billable result is charged even if a cached one exists.
 - Billing: `unknown` results, addresses with invalid syntax and known disposable domains (without explicit `check_smtp: true`) are not charged. Every other status costs 1 credit. See [Verification Reasons](/docs/verification-reasons/) for `reason` values.
 
-The free checker on the BillionVerify site lets you [see if a mailbox exists](https://billionverify.com/email-checker) for one address without writing a request.
+The free checker on the BillionVerify site lets you [check disposable, role and typo flags without code](https://billionverify.com/email-checker) for a pasted list. The SMTP mailbox check needs a free account.
 
 ## Response
 
@@ -95,4 +95,4 @@ The free checker on the BillionVerify site lets you [see if a mailbox exists](ht
 | `smtputf8` | boolean | `true` when the local part has non-ASCII characters, so your mail server must support SMTPUTF8 |
 | `smtp_response` | string | Redacted SMTP response. Returned only to allowlisted accounts |
 
-If you want to [verify one address in real time](https://billionverify.com/email-verifier) by hand and compare it with this response, the free verifier page returns the status and the disposable, role and catch-all flags.
+To compare this response with a browser result, [check the same address on the website](https://billionverify.com/email-checker). The free page returns the format, domain mail records, disposable and role flags; SMTP and catch-all results need a free account.

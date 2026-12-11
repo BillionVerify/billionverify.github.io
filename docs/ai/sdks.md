@@ -53,7 +53,7 @@ const verifyEmailTool = {
 };
 ```
 
-To see what the tool should return, compare it with [the BillionVerify Email Checker page](https://billionverify.com/email-checker) for the same address.
+To see what the tool should return for the format, domain and disposable checks, compare it with [BillionVerify's validity checker](https://billionverify.com/email-checker) for the same address.
 
 ## Best Practices
 
@@ -163,7 +163,7 @@ async function verifyWithCache(email: string) {
 }
 ```
 
-When you test the cache, [verify a sign-up address by hand](https://billionverify.com/email-verifier) first so you know what the cached value should look like.
+When you test the cache, [check a batch of sign-ups](https://billionverify.com/email-checker) in the free checker first so you know which flags to expect.
 
 ## Next Steps
 

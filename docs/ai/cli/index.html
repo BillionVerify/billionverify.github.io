@@ -282,7 +282,7 @@
 <span class="line"><span style="color:#8B949E"># Check credits</span></span>
 <span class="line"><span style="color:#FFA657">billionverify</span><span style="color:#A5D6FF"> credits</span></span></code></pre>
 <p><code>--no-smtp</code> skips the SMTP check on <code>verify</code>. <code>download</code> accepts <code>--valid</code>, <code>--invalid</code>, <code>--catchall</code>, <code>--role</code>, <code>--unknown</code>, <code>--disposable</code> and <code>--risky</code>.</p>
-<p>The SMTP check is on by default. To see that check on one address first, open <a href="https://billionverify.com/email-verifier">BillionVerify’s verifier page</a>.</p>
+<p>The SMTP check is on by default. The free website checker skips it, so <a href="https://billionverify.com/email-checker">paste a list into the free checker</a> to preview the format, domain, disposable and role results first.</p>
 <h3 id="output-formats">Output Formats</h3>
 <p><strong>Human-readable (default):</strong></p>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>  ✅ user@example.com</span></span>
@@ -306,7 +306,7 @@
 <span class="line"><span style="color:#7EE787">  "credits_used"</span><span style="color:#E6EDF3">: </span><span style="color:#79C0FF">1</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
 <p>The JSON output is the <code>data</code> object returned by the API, so it may contain more fields than shown here.</p>
-<p>To compare a CLI result with a browser result for one address, use <a href="https://billionverify.com/email-checker">the checker on billionverify.com</a>.</p>
+<p>To compare a CLI result with a browser result, use <a href="https://billionverify.com/email-checker">the checker on billionverify.com</a>.</p>
 <h3 id="exit-codes">Exit Codes</h3>
 <table>
 <thead>

@@ -154,7 +154,7 @@ Recommendations:
 - Consider if you want role-based addresses (info@, support@)
 ```
 
-To [confirm a contact's address still works](https://billionverify.com/email-verifier) by hand, you can also check one address in the free verifier.
+To [check a contact's address by hand](https://billionverify.com/email-checker), paste it into the website checker, which needs no sign-up.
 
 ## Shell Functions
 

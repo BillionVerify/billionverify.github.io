@@ -240,7 +240,7 @@
       <h1 class="mt-1.5 text-[2.375rem] leading-tight font-extrabold tracking-tight max-sm:text-[2rem]">LangChain</h1>
       <p class="mt-2 text-sm text-muted">By BillionVerify Team · Last reviewed <time datetime="2026-11-21">November 21, 2026</time></p>
       <div class="prose-bv mt-5"><p>Integrate email verification as a custom tool in LangChain for both Python and JavaScript/TypeScript.</p>
-<p>To <a href="https://billionverify.com/email-checker">find out if an address can receive mail</a> before you build the agent, try one on the BillionVerify site.</p>
+<p>To <a href="https://billionverify.com/email-checker">check whether a domain can receive mail</a> before you build the agent, try a few addresses on the BillionVerify site.</p>
 <h2 id="python">Python</h2>
 <h3 id="installation">Installation</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">pip</span><span style="color:#A5D6FF"> install</span><span style="color:#A5D6FF"> langchain</span><span style="color:#A5D6FF"> langchain-openai</span><span style="color:#A5D6FF"> requests</span></span></code></pre>
@@ -369,7 +369,7 @@
 <span class="line"><span style="color:#FF7B72">        return</span><span style="color:#E6EDF3"> {</span><span style="color:#A5D6FF">'error'</span><span style="color:#E6EDF3">: </span><span style="color:#A5D6FF">'Request timed out. Please try again.'</span><span style="color:#E6EDF3">}</span></span>
 <span class="line"><span style="color:#FF7B72">    except</span><span style="color:#E6EDF3"> requests.exceptions.RequestException </span><span style="color:#FF7B72">as</span><span style="color:#E6EDF3"> e:</span></span>
 <span class="line"><span style="color:#FF7B72">        return</span><span style="color:#E6EDF3"> {</span><span style="color:#A5D6FF">'error'</span><span style="color:#E6EDF3">: </span><span style="color:#FF7B72">f</span><span style="color:#A5D6FF">'Request failed: </span><span style="color:#FF7B72">{</span><span style="color:#79C0FF">str</span><span style="color:#E6EDF3">(e)</span><span style="color:#FF7B72">}</span><span style="color:#A5D6FF">'</span><span style="color:#E6EDF3">}</span></span></code></pre>
-<p>While you test the error paths, <a href="https://billionverify.com/email-verifier">the verifier at billionverify.com</a> shows what a clean result looks like for one address.</p>
+<p>While you test the error paths, <a href="https://billionverify.com/email-checker">the checker at billionverify.com</a> shows what a clean format and domain result looks like.</p>
 <h2 id="javascripttypescript">JavaScript/TypeScript</h2>
 <h3 id="installation-1">Installation</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">npm</span><span style="color:#A5D6FF"> install</span><span style="color:#A5D6FF"> @langchain/core</span><span style="color:#A5D6FF"> @langchain/openai</span><span style="color:#A5D6FF"> langchain</span><span style="color:#A5D6FF"> zod</span></span></code></pre>

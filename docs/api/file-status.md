@@ -24,7 +24,7 @@ GET /verify/file/{job_id}
 - `result_file_url` and `result_file_path` are **not** part of the public API contract.
 - `result_download_available` tells you whether the result file can be downloaded. `result_download_expires_at` is currently always `null`.
 
-While a job is still running, you can [check a suspicious address](https://billionverify.com/email-checker) from the file on the website without waiting for the results.
+While a job is still running, you can [check a suspicious address](https://billionverify.com/email-checker) from the file in the free website checker, with no sign-up, without waiting for the results.
 
 ## Response
 
@@ -95,4 +95,4 @@ Some fields appear only in certain states. For example `download_url` and the do
 | `failed`                 | Job failed                       |
 | `cancelled`              | Job was cancelled                |
 
-To [confirm an inbox exists](https://billionverify.com/email-verifier) for one address in the file, use the free single-address verifier.
+To [recheck a few rows from the file](https://billionverify.com/email-checker) by hand, paste them into the free website checker. It tests format, domain mail records and disposable domains, and the SMTP result needs a free account.

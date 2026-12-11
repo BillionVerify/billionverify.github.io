@@ -287,7 +287,7 @@
 </tbody>
 </table>
 <p>New verifications no longer return <code>risky</code>. The blocklist check behind it was removed on 2026-09-11, and <code>risky</code> never means “retry later”. A check that could not finish is returned as <code>unknown</code>, which is not charged.</p>
-<p>If a status in your logs looks surprising, you can try the same address in <a href="https://billionverify.com/email-checker">BillionVerify’s address checker</a> and compare the status and flags.</p>
+<p>If a status in your logs looks surprising, you can try the same address in <a href="https://billionverify.com/email-checker">BillionVerify’s address checker</a> and compare the format, domain and disposable flags.</p>
 <h2 id="error-codes">Error Codes</h2>
 <p>Every error response has <code>success: false</code>, a numeric string in <code>code</code>, and the same code in <code>error.code</code>. Branch on <code>code</code>, not on the message text.</p>
 <table>
@@ -484,7 +484,7 @@
 </table>
 <h3 id="3-prefer-webhooks-for-file-jobs">3. Prefer Webhooks for File Jobs</h3>
 <p>Polling is supported, but webhooks are a better fit for long-running file verification workflows.</p>
-<p>Before you decide how to handle an unknown result, you can <a href="https://billionverify.com/email-verifier">test whether an address is deliverable</a> in the free single-address verifier and see how the status looks there.</p>
+<p>Before you decide how to handle an unknown result, you can <a href="https://billionverify.com/email-checker">test an address for typos and domain problems</a> in the free checker and see what it flags.</p>
 </div>
     </article>
 

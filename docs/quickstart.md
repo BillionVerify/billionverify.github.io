@@ -210,7 +210,7 @@ A successful verification returns a response like this:
 
 `unknown` results and addresses with invalid syntax are not charged.
 
-Before you run any code, the [free email checker](https://billionverify.com/email-checker) lets you look at a real result for one address, with no account needed.
+Before you run any code, you can [paste a few addresses into BillionVerify's free checker](https://billionverify.com/email-checker) to see format, domain and disposable results. It needs no sign-up or credit card.
 
 ## Step 5: Use an SDK (Recommended)
 
@@ -324,7 +324,7 @@ const onEmailBlur = async (email) => {
 };
 ```
 
-To [prove a mailbox can accept mail](https://billionverify.com/email-verifier) by hand before you build the form, run one address through the free single-address verifier first.
+Before you build the form, [test your sign-up addresses for typos and disposable domains](https://billionverify.com/email-checker) in the browser. The checker catches mistakes such as gmail.con and needs no account.
 
 ### List Cleaning
 Check each address before sending a campaign. For long lists, [upload a file](/docs/api/upload-file/) instead of looping over single requests:

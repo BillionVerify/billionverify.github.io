@@ -35,13 +35,13 @@ A hard block is not always right. Many teams explain the rule and ask for a last
 
 ### Avoid false positives
 
-Watch for false positives. The BillionVerify list includes privacy relays such as relay.firefox.com, simplelogin.com and duck.com. Rejecting every entry also rejects people who use relays for privacy, and a new company domain can trip an age check. Do not block Gmail or Outlook because they are free. Keep your own exceptions list. To see how a privacy relay is flagged before you set a rule, you can [verify an email address for free](https://billionverify.com/email-verifier) and read the flags it returns.
+Watch for false positives. The BillionVerify list includes privacy relays such as relay.firefox.com, simplelogin.com and duck.com. Rejecting every entry also rejects people who use relays for privacy, and a new company domain can trip an age check. Do not block Gmail or Outlook because they are free. Keep your own exceptions list. To see how a privacy relay is flagged before you set a rule, you can [paste a relay address into the free checker](https://billionverify.com/email-checker) and read the flags it returns.
 
 ## Which tools can run the check?
 
 BillionVerify publishes an [open-source library on GitHub](https://github.com/BillionVerify/disposable) with Go and Rust packages and a Go command-line tool. According to its README, it embeds domains merged from nine community lists, and the list held 220,601 domains on 27 October 2026. Rule order is exceptions first, then an exact match, then wildcard suffixes. The README also documents a [hosted check](/docs/api/disposable-check/) that does not use credits and performs only the domain lookup.
 
-For one address, the free disposable email checker answers a single question: is the domain disposable? To find throwaway addresses already in your database, run a bulk verification and segment them before the next campaign. Before you write any code, you can paste a suspect address into [BillionVerify](https://billionverify.com/email-checker) and see the disposable flag next to the live SMTP result.
+For one address, the free disposable email checker answers a single question: is the domain disposable? To find throwaway addresses already in your database, run a bulk verification and segment them before the next campaign. Before you write any code, you can paste a suspect address into [BillionVerify](https://billionverify.com/email-checker) and see the disposable flag next to the role and free-provider flags.
 
 BillionVerify does not provide temporary inboxes. A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month.
 

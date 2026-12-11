@@ -8,7 +8,7 @@ Canonical page: https://billionverify.github.io/docs/sdks/node/
 
 The Node.js SDK is a small TypeScript client for the BillionVerify API. It requires Node.js 18 or later (it uses the built-in `fetch`) and ships both ESM and CommonJS builds with type definitions.
 
-To [check whether a contact's email still works](https://billionverify.com/email-checker) before you script it, use the free page for one address.
+To [check a list of contacts in one go](https://billionverify.com/email-checker) before you script it, paste up to 1,000 addresses into the free checker page.
 
 ## Installation
 
@@ -311,7 +311,7 @@ const client = new BillionVerify({
 });
 ```
 
-For a manual comparison of one address with your script's output, use an [SMTP email verifier](https://billionverify.com/email-verifier) on the website.
+To compare your script's output with the website, paste the same addresses into [an email list checker with no sign-up](https://billionverify.com/email-checker). The format, domain and disposable results should match; the SMTP result needs a free account.
 
 ## Framework Integration
 

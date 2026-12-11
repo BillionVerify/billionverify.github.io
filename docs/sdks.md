@@ -39,7 +39,7 @@ const result = await response.json();
 const result = await client.verify('user@example.com');
 ```
 
-To see a result before you install anything, use the [email address checker](https://billionverify.com/email-checker) with one address.
+To see a result before you install anything, [paste an address into the free web checker](https://billionverify.com/email-checker). It needs no sign-up.
 
 ### Type Safety
 
@@ -69,7 +69,7 @@ All our SDKs provide:
 
 The webhook signature helper in each SDK signs the request body only, while the API also signs the timestamp. See the webhook section of each SDK page for a working verification snippet.
 
-For a manual look at one address, [BillionVerify's mailbox verifier](https://billionverify.com/email-verifier) returns the same kind of status and flags.
+To compare a manual check with SDK output, use [the checker on BillionVerify's website](https://billionverify.com/email-checker), which tests up to 1,000 addresses for format, domain mail records, disposable domains and role names. Mailbox-level SMTP checks need the API or a free account.
 
 ## Quick Comparison
 

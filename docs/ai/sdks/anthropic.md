@@ -4,7 +4,7 @@ Canonical page: https://billionverify.github.io/docs/ai/sdks/anthropic/
 
 Use BillionVerify directly with Anthropic's Claude models through their native tool use feature.
 
-While you build the tool, the [email checker tool](https://billionverify.com/email-checker) on the website gives you a reference result for one address.
+While you build the tool, [BillionVerify's checker for reference results](https://billionverify.com/email-checker) shows how format, domain and disposable problems look.
 
 ## Installation
 
@@ -256,7 +256,7 @@ async function chatWithMultipleTools(userMessage: string) {
 }
 ```
 
-When a tool call returns something unexpected, run the same address through [the BillionVerify Email Verifier page](https://billionverify.com/email-verifier) and compare the status.
+When a tool call returns something unexpected, run the same address through [the BillionVerify Email Checker page](https://billionverify.com/email-checker) and compare the syntax, domain and disposable results. The SMTP part needs a free account.
 
 ### With streaming
 

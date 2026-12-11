@@ -240,7 +240,7 @@
       <h1 class="mt-1.5 text-[2.375rem] leading-tight font-extrabold tracking-tight max-sm:text-[2rem]">Anthropic Claude</h1>
       <p class="mt-2 text-sm text-muted">By BillionVerify Team · Last reviewed <time datetime="2026-11-21">November 21, 2026</time></p>
       <div class="prose-bv mt-5"><p>Use BillionVerify directly with Anthropic’s Claude models through their native tool use feature.</p>
-<p>While you build the tool, the <a href="https://billionverify.com/email-checker">email checker tool</a> on the website gives you a reference result for one address.</p>
+<p>While you build the tool, <a href="https://billionverify.com/email-checker">BillionVerify’s checker for reference results</a> shows how format, domain and disposable problems look.</p>
 <h2 id="installation">Installation</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">npm</span><span style="color:#A5D6FF"> install</span><span style="color:#A5D6FF"> @anthropic-ai/sdk</span></span></code></pre>
 <h2 id="basic-setup">Basic Setup</h2>
@@ -470,7 +470,7 @@
 <span class="line"><span style="color:#E6EDF3">    }</span></span>
 <span class="line"><span style="color:#E6EDF3">  }</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
-<p>When a tool call returns something unexpected, run the same address through <a href="https://billionverify.com/email-verifier">the BillionVerify Email Verifier page</a> and compare the status.</p>
+<p>When a tool call returns something unexpected, run the same address through <a href="https://billionverify.com/email-checker">the BillionVerify Email Checker page</a> and compare the syntax, domain and disposable results. The SMTP part needs a free account.</p>
 <h3 id="with-streaming">With streaming</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="typescript"><code><span class="line"><span style="color:#FF7B72">async</span><span style="color:#FF7B72"> function</span><span style="color:#D2A8FF"> chatStream</span><span style="color:#E6EDF3">(</span><span style="color:#FFA657">userMessage</span><span style="color:#FF7B72">:</span><span style="color:#79C0FF"> string</span><span style="color:#E6EDF3">) {</span></span>
 <span class="line"><span style="color:#FF7B72">  const</span><span style="color:#79C0FF"> messages</span><span style="color:#FF7B72">:</span><span style="color:#FFA657"> Anthropic</span><span style="color:#E6EDF3">.</span><span style="color:#FFA657">MessageParam</span><span style="color:#E6EDF3">[] </span><span style="color:#FF7B72">=</span><span style="color:#E6EDF3"> [</span></span>

@@ -44,7 +44,7 @@ billionverify config set api_key YOUR_API_KEY
 
 Claude Code can then run the `billionverify` command directly. See [CLI Tools](/docs/ai/cli/) for the commands.
 
-If you just want to see one result before you set anything up, an [online email checker](https://billionverify.com/email-checker) shows it for a single address without a sign-up.
+If you just want to see a result before you set anything up, [BillionVerify's email address checker](https://billionverify.com/email-checker) shows the format, domain and disposable results for pasted addresses without a sign-up.
 
 ## Usage Examples
 
@@ -238,7 +238,7 @@ Ask for best practices:
 - "How should I validate emails in my signup form?"
 - "What's the best way to clean my mailing list?"
 
-When Claude Code suggests a rule for your signup form, test an example address in [the verifier on billionverify.com](https://billionverify.com/email-verifier) to see the flags it would act on.
+When Claude Code suggests a rule for your signup form, [test example addresses in the free checker](https://billionverify.com/email-checker) to see the disposable and role flags it would act on.
 
 ## Next Steps
 

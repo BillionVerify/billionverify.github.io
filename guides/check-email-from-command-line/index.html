@@ -115,7 +115,7 @@
       </p>
 
       <div class="prose-bv mt-6"><p>This guide checks one email address with <code>curl</code> and the BillionVerify API, then reads the result with <code>jq</code>. It takes about two minutes. You need an API key from your BillionVerify dashboard.</p>
-<p>If you only want to check a single address by hand, you do not need a key. The <a href="https://billionverify.com/email-checker">BillionVerify Email Checker</a> runs the same checks in the browser, 20 times every 24 hours, with no sign-up.</p>
+<p>If you only want to check a few addresses by hand, you do not need a key. The <a href="https://billionverify.com/email-checker">free checker in your browser</a> tests format, domain mail records, disposable domains and role names, with no sign-up.</p>
 <h2 id="1-store-your-key">1. Store your key</h2>
 <p>Keep the key out of your shell history and your scripts.</p>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FF7B72">export</span><span style="color:#E6EDF3"> BV_API_KEY</span><span style="color:#FF7B72">=</span><span style="color:#A5D6FF">"sk_your_key_here"</span></span></code></pre>
@@ -183,7 +183,7 @@
 </tbody>
 </table>
 <p>The <code>is_*</code> flags are separate from <code>status</code>. An address can be <code>valid</code> and still have <code>is_role: true</code>.</p>
-<p>If a result surprises you, open the Email Verifier on <a href="https://billionverify.com/email-verifier">BillionVerify</a> and run the same address. It shows the mailbox check in the browser, with no key.</p>
+<p>If a result surprises you, paste the same address into <a href="https://billionverify.com/email-checker">the BillionVerify checker in your browser</a> and compare the format, domain and disposable results. It needs no key, and the SMTP result needs a free account.</p>
 <h2 id="5-a-small-loop-for-a-few-addresses">5. A small loop for a few addresses</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FF7B72">while</span><span style="color:#79C0FF"> read</span><span style="color:#79C0FF"> -r</span><span style="color:#A5D6FF"> email</span><span style="color:#E6EDF3">; </span><span style="color:#FF7B72">do</span></span>
 <span class="line"><span style="color:#FFA657">  curl</span><span style="color:#79C0FF"> -s</span><span style="color:#79C0FF"> -X</span><span style="color:#A5D6FF"> POST</span><span style="color:#A5D6FF"> https://api.billionverify.com/v1/verify/single</span><span style="color:#FF7B72"> \</span></span>

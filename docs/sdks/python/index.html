@@ -244,7 +244,7 @@
 </blockquote>
 <p><strong>Source code:</strong> <a href="https://github.com/BillionVerify/billionverify-python">github.com/BillionVerify/billionverify-python</a></p>
 <p>The Python SDK has a synchronous client (<code>BillionVerify</code>) and an asynchronous client (<code>AsyncBillionVerify</code>), both built on <code>httpx</code>. It requires Python 3.8 or later.</p>
-<p>To <a href="https://billionverify.com/email-checker">check if an address will bounce</a> before you write the call, the free page checks one address with no account.</p>
+<p>To <a href="https://billionverify.com/email-checker">check if addresses look deliverable</a> before you write the call, paste them into the free page. It needs no account.</p>
 <h2 id="installation">Installation</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">pip</span><span style="color:#A5D6FF"> install</span><span style="color:#A5D6FF"> billionverify</span></span></code></pre>
 <h2 id="quick-start">Quick Start</h2>
@@ -508,7 +508,7 @@
 <span class="line"><span style="color:#FFA657">    api_key</span><span style="color:#FF7B72">=</span><span style="color:#E6EDF3">os.environ[</span><span style="color:#A5D6FF">'BV_API_KEY'</span><span style="color:#E6EDF3">],</span></span>
 <span class="line"><span style="color:#FFA657">    retries</span><span style="color:#FF7B72">=</span><span style="color:#79C0FF">5</span><span style="color:#E6EDF3">,  </span><span style="color:#8B949E"># Up to 5 attempts for retryable errors</span></span>
 <span class="line"><span style="color:#E6EDF3">)</span></span></code></pre>
-<p>When a script result surprises you, check the address in <a href="https://billionverify.com/email-verifier">BillionVerify’s no-sign-up verifier</a> and compare the status.</p>
+<p>When a script result surprises you, check the address in <a href="https://billionverify.com/email-checker">BillionVerify’s checker without an account</a> and compare the format, domain and disposable results.</p>
 <h2 id="framework-integration">Framework Integration</h2>
 <h3 id="django">Django</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#8B949E"># views.py</span></span>

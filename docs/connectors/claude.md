@@ -29,7 +29,7 @@ The connector gives Claude 11 tools that cover four jobs.
 
 Each result says whether the address is valid, invalid, catch-all, disposable, a role account or unknown. See [Status and error codes](/docs/api/errors/) for what each status means.
 
-To see those statuses on one address without Claude, open [the free BillionVerify verifier](https://billionverify.com/email-verifier).
+Without Claude, the [BillionVerify list checker](https://billionverify.com/email-checker) shows the format, domain, disposable and role results for up to 1,000 pasted addresses. The SMTP-based statuses need a free account.
 
 ### Prompts to start with
 

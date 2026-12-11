@@ -15,7 +15,7 @@ Adding email verification to a Node.js or Python app follows the same shape in b
 
 In Node.js, version 18 or higher gives you native fetch, so a basic call needs no extra package. Older versions can use node-fetch or axios. In Python, the guide assumes version 3.8 or higher and the requests library, with aiohttp for async work. In both cases the key lives in an environment variable loaded from a .env file, never in source control or client-side code.
 
-The response gives you more than a yes or no. In the newest BillionVerify guide, the result carries a status such as valid, invalid, disposable, catchall, role or unknown, plus a reason and flags such as is_disposable and is_role. Older tutorials in the series show different field names, so copy names from the current [API reference](/docs/api/). To see what one response looks like before you write the client, run an address through the [email checker](https://billionverify.com/email-checker).
+The response gives you more than a yes or no. In the newest BillionVerify guide, the result carries a status such as valid, invalid, disposable, catchall, role or unknown, plus a reason and flags such as is_disposable and is_role. Older tutorials in the series show different field names, so copy names from the current [API reference](/docs/api/). To see how format, domain and disposable problems look before you write the client, [paste a few addresses into the checker](https://billionverify.com/email-checker).
 
 ## What patterns hold up in production?
 
@@ -43,7 +43,7 @@ For many addresses, BillionVerify documents [POST /verify/bulk](/docs/api/verify
 
 Set a timeout on every call. When it fires, or when the result is unknown or catchall, let the user through, store a flag and re-check later. Block only clear failures, such as invalid syntax or a domain with no mail records. Unknown results cost nothing in BillionVerify, and neither do syntax failures.
 
-Test with mocked HTTP responses so unit tests never spend credits. Log outcomes, response times and error rates, and alert on a spike in authentication failures. A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month. When a test case needs a real address to compare against, [a free online email verification tool](https://billionverify.com/email-verifier) gives you a reference result for one address.
+Test with mocked HTTP responses so unit tests never spend credits. Log outcomes, response times and error rates, and alert on a spike in authentication failures. A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month. When a test case needs a real address to compare against, [a free online checker for up to 1,000 addresses](https://billionverify.com/email-checker) gives you a reference result for the format, domain and disposable checks.
 
 ## Original article
 

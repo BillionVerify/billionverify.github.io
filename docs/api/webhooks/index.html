@@ -357,7 +357,7 @@ it to verify webhook signatures.</p>
 </tbody>
 </table>
 <p>Delivery is at-least-once, so the same event can arrive more than once. Respond with any <code>2xx</code> status to confirm it. Other responses and timeouts (30 seconds) count as failures, and the delivery is retried with a growing delay for about 24 hours.</p>
-<p>While you wait for a file job to finish, you can look at a single suspicious address with <a href="https://billionverify.com/email-checker">the free BillionVerify checker</a>.</p>
+<p>While you wait for a file job to finish, you can look at a suspicious address with <a href="https://billionverify.com/email-checker">the free BillionVerify checker</a>.</p>
 <h2 id="webhook-payload">Webhook Payload</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E6EDF3">{</span></span>
 <span class="line"><span style="color:#7EE787">  "event"</span><span style="color:#E6EDF3">: </span><span style="color:#A5D6FF">"file.completed"</span><span style="color:#E6EDF3">,</span></span>
@@ -429,7 +429,7 @@ it to verify webhook signatures.</p>
 <span class="line"><span style="color:#E6EDF3">        hashlib.sha256,</span></span>
 <span class="line"><span style="color:#E6EDF3">    ).hexdigest()</span></span>
 <span class="line"><span style="color:#FF7B72">    return</span><span style="color:#E6EDF3"> hmac.compare_digest(signature, expected)</span></span></code></pre>
-<p>Webhooks only announce file jobs. For a single address, <a href="https://billionverify.com/email-verifier">BillionVerify’s web verifier</a> returns the result on the page right away.</p>
+<p>Webhooks only announce file jobs. For a quick list, <a href="https://billionverify.com/email-checker">paste it into BillionVerify’s browser page</a>; the result appears on the page right away.</p>
 </div>
     </article>
 

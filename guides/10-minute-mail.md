@@ -44,9 +44,9 @@ A timed inbox is the wrong tool for any login you want to keep. The 10MinuteMail
 
 ## Why do some sites refuse these addresses?
 
-Fake signups and repeat free trials cost site owners money. The usual defense takes the part after the @ sign and compares it with a list of known disposable providers. If your address is refused, the site wants a mailbox you own. To see that rule at work, run a timed-inbox address through an [email verifier](https://billionverify.com/email-verifier) and read the disposable flag it returns.
+Fake signups and repeat free trials cost site owners money. The usual defense takes the part after the @ sign and compares it with a list of known disposable providers. If your address is refused, the site wants a mailbox you own. To see that rule at work, [check a timed-inbox address for the disposable flag](https://billionverify.com/email-checker) in the free checker.
 
-BillionVerify does not provide temporary inboxes. It offers a free disposable email checker that runs that domain check on one address. It also publishes an [open-source domain list on GitHub](https://github.com/BillionVerify/disposable), with Go and Rust packages. Its README says the entries are merged from nine community lists and updated hourly. If you want to [check whether an email address exists](https://billionverify.com/email-checker) before you trust it, paste one address into the free checker page. It runs a live SMTP check and needs no account.
+BillionVerify does not provide temporary inboxes. It offers a free disposable email checker that runs that domain check. It also publishes an [open-source domain list on GitHub](https://github.com/BillionVerify/disposable), with Go and Rust packages. Its README says the entries are merged from nine community lists and updated hourly. If you want to [check whether an address is disposable, role-based or mistyped](https://billionverify.com/email-checker) before you trust it, paste it into the free checker page. It needs no account.
 
 A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month. Unknown results cost nothing.
 

@@ -244,7 +244,7 @@
 </blockquote>
 <p><strong>Source code:</strong> <a href="https://github.com/BillionVerify/billionverify-php">github.com/BillionVerify/billionverify-php</a></p>
 <p>The PHP SDK is a thin client built on Guzzle. Methods return the decoded JSON response as a PHP array, so results are read as <code>$result['data']['status']</code>. The SDK has no Laravel package; the Laravel section below shows how to wire the client into an app yourself.</p>
-<p>Try one address first with <a href="https://billionverify.com/email-checker">BillionVerify’s no-sign-up checker</a>.</p>
+<p>Try a few addresses first with <a href="https://billionverify.com/email-checker">BillionVerify’s no-sign-up checker</a>; it takes up to 1,000 at a time.</p>
 <h2 id="installation">Installation</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">composer</span><span style="color:#A5D6FF"> require</span><span style="color:#A5D6FF"> billionverify/billionverify-php:dev-main</span></span></code></pre>
 <h2 id="requirements">Requirements</h2>
@@ -465,7 +465,7 @@
 <span class="line"><span style="color:#79C0FF">    echo</span><span style="color:#A5D6FF"> "API error: "</span><span style="color:#FF7B72"> .</span><span style="color:#E6EDF3"> $e</span><span style="color:#FF7B72">-&gt;</span><span style="color:#D2A8FF">getMessage</span><span style="color:#E6EDF3">() </span><span style="color:#FF7B72">.</span><span style="color:#A5D6FF"> "</span><span style="color:#FF7B72">\n</span><span style="color:#A5D6FF">"</span><span style="color:#E6EDF3">;</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
 <p>The SDK retries 429, 500, 502 and 503 responses with exponential backoff (<code>2^attempt</code> seconds, or the <code>Retry-After</code> header on 429) before it throws. <code>retries</code> is the maximum number of attempts, including the first one.</p>
-<p>To compare a Laravel result with the website, run the same address through <a href="https://billionverify.com/email-verifier">billionverify.com’s verifier</a>.</p>
+<p>To compare a Laravel result with the website, <a href="https://billionverify.com/email-checker">run the same addresses through the free checker</a> and compare the format, domain and disposable results.</p>
 <h2 id="laravel-integration">Laravel Integration</h2>
 <p>The SDK ships no service provider, facade or validation rule. The examples below use the plain <code>Client</code> class and add the Laravel glue in your own app.</p>
 <h3 id="service-provider">Service Provider</h3>

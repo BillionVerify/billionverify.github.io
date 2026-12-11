@@ -45,7 +45,7 @@ For a long-term account, a forwarding alias is better than a burner email. It se
 
 A site that asks for an email address wants to reach you later. A temporary address breaks that plan within hours. Sites also see fake signups, repeat free trials and receipts that go nowhere.
 
-So many forms compare the domain after the @ sign with a list of known temporary services. If the domain is listed, the form asks for another address. When the account matters, use a mailbox you own. Paste a temp mail address into the checker at [billionverify.com](https://billionverify.com/email-checker) to see how a form would flag it.
+So many forms compare the domain after the @ sign with a list of known temporary services. If the domain is listed, the form asks for another address. When the account matters, use a mailbox you own. Paste a temp mail address into [the free checker at billionverify.com](https://billionverify.com/email-checker) to see how a form would flag it.
 
 ### Tools for site owners
 
@@ -53,7 +53,7 @@ BillionVerify builds email verification tools for people who run forms.
 
 The free disposable email checker takes one address and answers one question: is the domain disposable? For code, BillionVerify publishes an [open-source library on GitHub](https://github.com/BillionVerify/disposable) with Go and Rust packages. Its README says the domains are merged from nine community lists and updated hourly. The list held 220,601 domains on 27 October 2026.
 
-Do not block Gmail or Outlook only because they are free. They are real mailboxes. To confirm that a free mailbox is real, run it through [BillionVerify's free verifier](https://billionverify.com/email-verifier) and read the live SMTP result.
+Do not block Gmail or Outlook only because they are free. They are real mailboxes. To see how one shows up, [check a free provider address](https://billionverify.com/email-checker) and read the free-provider flag.
 
 A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month.
 

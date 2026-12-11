@@ -45,7 +45,7 @@ Skip it when you want the account later. A password reset goes to the same open 
 
 Sites also know these domains. Public lists of disposable providers include the main domain of each service here, and a site that finds one on its list may refuse the address. A refusal means the site wants a mailbox you own. Try one of the three domains in [BillionVerify's free checker](https://billionverify.com/email-checker) and see how a form would flag it.
 
-BillionVerify does not provide temporary inboxes. It publishes an [open domain list on GitHub](https://github.com/BillionVerify/disposable), merged from nine community lists and updated hourly. It held 220,601 entries on 27 October 2026, and all three primary domains are in it. A free disposable email checker on the BillionVerify site runs the same domain check on one address. You can also test a single address at [billionverify.com](https://billionverify.com/email-verifier), which adds role and catch-all flags and a live SMTP check.
+BillionVerify does not provide temporary inboxes. It publishes an [open domain list on GitHub](https://github.com/BillionVerify/disposable), merged from nine community lists and updated hourly. It held 220,601 entries on 27 October 2026, and all three primary domains are in it. A free disposable email checker on the BillionVerify site runs the same domain check. You can also paste up to 1,000 addresses into [billionverify.com](https://billionverify.com/email-checker) to see role, free-provider and typo flags next to the disposable flag, with no sign-up.
 
 ## Original article
 

@@ -67,7 +67,7 @@ export async function POST(req: Request) {
 
 The SDK caches the key in memory, so it does not call Vercel Connect again for every address.
 
-To see what a response should look like before you deploy, try one address in [BillionVerify's browser checker](https://billionverify.com/email-checker).
+To see what a request should return before you deploy, try a few addresses in [BillionVerify's browser checker](https://billionverify.com/email-checker). It is free and needs no key.
 
 ### Use per-user keys
 
@@ -89,7 +89,7 @@ The same key works for every endpoint.
 - [Verify in bulk](/docs/api/verify-bulk/), up to 50 addresses per request
 - [Upload a file](/docs/api/upload-file/) for a background job
 
-To [run a live SMTP check on one address](https://billionverify.com/email-verifier) by hand rather than from code, use the free verifier page. It needs no key.
+To run the same addresses through the website instead of code, [check addresses without an API key](https://billionverify.com/email-checker). SMTP mailbox checks and catch-all detection need a free account.
 
 ## Credits
 

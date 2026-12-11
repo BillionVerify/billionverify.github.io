@@ -169,7 +169,7 @@ if __name__ == '__main__':
     print(f'Results: {valid} valid, {invalid} invalid, {unknown} unknown')
 ```
 
-Before you run the script, you can also paste one address into an [email verifier tool](https://billionverify.com/email-verifier) on the website to see what it should report.
+Before you run the script, you can also [paste a short list into the website checker](https://billionverify.com/email-checker) to see what it should report for the format, domain and disposable checks.
 
 ### CI/CD Integration
 

@@ -4,7 +4,7 @@ Canonical page: https://billionverify.github.io/docs/
 
 BillionVerify verifies email addresses through a REST API. These docs cover the API, the official SDKs and the AI integrations.
 
-To see what a result looks like before you write any code, you can [test a single address by hand](https://billionverify.com/email-checker) on the BillionVerify site. It needs no sign-up.
+To see what the checks look at before you write any code, [try the free checker on the BillionVerify site](https://billionverify.com/email-checker). It needs no sign-up or credit card.
 
 ## Getting Started
 
@@ -19,7 +19,7 @@ To see what a result looks like before you write any code, you can [test a singl
 - **Unknown results are free** - You are not charged when a check cannot reach a definite answer
 - **Disposable check** - `/verify/disposable` is a free domain lookup
 
-The free single-address page, [the BillionVerify verifier](https://billionverify.com/email-verifier), shows the status and the disposable, role and catch-all flags for one address.
+The website's [list checker for up to 1,000 addresses](https://billionverify.com/email-checker) tests format, domain mail records, disposable domains, role names and typos. It does not email anyone or store your list.
 
 ## Quick Example
 

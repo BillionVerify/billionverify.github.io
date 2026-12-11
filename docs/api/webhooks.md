@@ -128,7 +128,7 @@ DELETE /webhooks/{webhook_id}
 
 Delivery is at-least-once, so the same event can arrive more than once. Respond with any `2xx` status to confirm it. Other responses and timeouts (30 seconds) count as failures, and the delivery is retried with a growing delay for about 24 hours.
 
-While you wait for a file job to finish, you can look at a single suspicious address with [the free BillionVerify checker](https://billionverify.com/email-checker).
+While you wait for a file job to finish, you can look at a suspicious address with [the free BillionVerify checker](https://billionverify.com/email-checker).
 
 ## Webhook Payload
 
@@ -225,4 +225,4 @@ def verify_webhook_signature(raw_body: bytes, timestamp: str, signature: str, se
     return hmac.compare_digest(signature, expected)
 ```
 
-Webhooks only announce file jobs. For a single address, [BillionVerify's web verifier](https://billionverify.com/email-verifier) returns the result on the page right away.
+Webhooks only announce file jobs. For a quick list, [paste it into BillionVerify's browser page](https://billionverify.com/email-checker); the result appears on the page right away.

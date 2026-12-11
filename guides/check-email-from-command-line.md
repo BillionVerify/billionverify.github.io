@@ -4,7 +4,7 @@ Canonical page: https://billionverify.github.io/guides/check-email-from-command-
 
 This guide checks one email address with `curl` and the BillionVerify API, then reads the result with `jq`. It takes about two minutes. You need an API key from your BillionVerify dashboard.
 
-If you only want to check a single address by hand, you do not need a key. The [BillionVerify Email Checker](https://billionverify.com/email-checker) runs the same checks in the browser, 20 times every 24 hours, with no sign-up.
+If you only want to check a few addresses by hand, you do not need a key. The [free checker in your browser](https://billionverify.com/email-checker) tests format, domain mail records, disposable domains and role names, with no sign-up.
 
 ## 1. Store your key
 
@@ -61,7 +61,7 @@ curl -s -X POST https://api.billionverify.com/v1/verify/single \
 
 The `is_*` flags are separate from `status`. An address can be `valid` and still have `is_role: true`.
 
-If a result surprises you, open the Email Verifier on [BillionVerify](https://billionverify.com/email-verifier) and run the same address. It shows the mailbox check in the browser, with no key.
+If a result surprises you, paste the same address into [the BillionVerify checker in your browser](https://billionverify.com/email-checker) and compare the format, domain and disposable results. It needs no key, and the SMTP result needs a free account.
 
 ## 5. A small loop for a few addresses
 

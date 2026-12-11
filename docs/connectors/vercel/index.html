@@ -303,7 +303,7 @@
 <span class="line"><span style="color:#FF7B72">  return</span><span style="color:#E6EDF3"> Response.</span><span style="color:#D2A8FF">json</span><span style="color:#E6EDF3">(body.data);</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
 <p>The SDK caches the key in memory, so it does not call Vercel Connect again for every address.</p>
-<p>To see what a response should look like before you deploy, try one address in <a href="https://billionverify.com/email-checker">BillionVerify’s browser checker</a>.</p>
+<p>To see what a request should return before you deploy, try a few addresses in <a href="https://billionverify.com/email-checker">BillionVerify’s browser checker</a>. It is free and needs no key.</p>
 <h3 id="use-per-user-keys">Use per-user keys</h3>
 <p>Pass the signed-in user’s ID as the subject.</p>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#FF7B72">const</span><span style="color:#79C0FF"> apiKey</span><span style="color:#FF7B72"> =</span><span style="color:#FF7B72"> await</span><span style="color:#D2A8FF"> getToken</span><span style="color:#E6EDF3">(</span><span style="color:#A5D6FF">'billionverify/billionverify-prod'</span><span style="color:#E6EDF3">, {</span></span>
@@ -317,7 +317,7 @@
 <li><a href="/docs/api/verify-bulk/">Verify in bulk</a>, up to 50 addresses per request</li>
 <li><a href="/docs/api/upload-file/">Upload a file</a> for a background job</li>
 </ul>
-<p>To <a href="https://billionverify.com/email-verifier">run a live SMTP check on one address</a> by hand rather than from code, use the free verifier page. It needs no key.</p>
+<p>To run the same addresses through the website instead of code, <a href="https://billionverify.com/email-checker">check addresses without an API key</a>. SMTP mailbox checks and catch-all detection need a free account.</p>
 <h2 id="credits">Credits</h2>
 <p>Verifications through the connector use the credits in your BillionVerify account at the normal rate. Unknown results cost nothing. Vercel bills its own token requests separately under Vercel Connect pricing.</p>
 </div>

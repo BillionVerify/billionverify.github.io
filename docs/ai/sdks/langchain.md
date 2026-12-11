@@ -4,7 +4,7 @@ Canonical page: https://billionverify.github.io/docs/ai/sdks/langchain/
 
 Integrate email verification as a custom tool in LangChain for both Python and JavaScript/TypeScript.
 
-To [find out if an address can receive mail](https://billionverify.com/email-checker) before you build the agent, try one on the BillionVerify site.
+To [check whether a domain can receive mail](https://billionverify.com/email-checker) before you build the agent, try a few addresses on the BillionVerify site.
 
 ## Python
 
@@ -155,7 +155,7 @@ def verify_email(email: str) -> dict:
         return {'error': f'Request failed: {str(e)}'}
 ```
 
-While you test the error paths, [the verifier at billionverify.com](https://billionverify.com/email-verifier) shows what a clean result looks like for one address.
+While you test the error paths, [the checker at billionverify.com](https://billionverify.com/email-checker) shows what a clean format and domain result looks like.
 
 ## JavaScript/TypeScript
 

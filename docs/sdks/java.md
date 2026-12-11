@@ -8,7 +8,7 @@ Canonical page: https://billionverify.github.io/docs/sdks/java/
 
 The Java SDK is a small client built on OkHttp and Jackson. Responses are Java records. All methods are blocking and throw the checked `BillionVerifyException`. The SDK has no Spring Boot starter; the Spring Boot section below shows how to register the client as a bean yourself.
 
-For a one-off look at an address, [billionverify.com's checker](https://billionverify.com/email-checker) needs no sign-up.
+For a one-off look at a few addresses, [billionverify.com's checker](https://billionverify.com/email-checker) needs no sign-up.
 
 ## Installation
 
@@ -349,7 +349,7 @@ try {
 
 The SDK retries 429, 500, 502 and 503 responses with exponential backoff before it throws. `retries` is the maximum number of attempts, including the first one.
 
-You can also [check that an address will not bounce](https://billionverify.com/email-verifier) by hand in the free verifier, which is handy when you debug a Spring Boot flow.
+When you debug a Spring Boot flow, you can also [paste a failing address into the web checker](https://billionverify.com/email-checker) to see whether its format, domain or disposable flags explain the result.
 
 ### Custom Exception Handler
 

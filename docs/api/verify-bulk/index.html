@@ -290,7 +290,7 @@
 </table>
 <p>Sending more than 50 emails returns HTTP <code>400</code> with code <code>3103</code>. Use <a href="/docs/api/upload-file/">file upload</a> for larger lists.</p>
 <p>Billing is the same as for single verification: <code>unknown</code> results, addresses with invalid syntax and known disposable domains are not charged. Disposable domains are charged only when you explicitly send <code>check_smtp: true</code> and the SMTP check returns a definite result. Every other status costs 1 credit.</p>
-<p>Use the free web page to <a href="https://billionverify.com/email-checker">test an address before the first send</a> when you want one quick result without building a batch.</p>
+<p>Use the free web page to <a href="https://billionverify.com/email-checker">test addresses before the first send</a> when you want a quick result without building a batch. It takes up to 1,000 addresses per paste.</p>
 <h2 id="response">Response</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E6EDF3">{</span></span>
 <span class="line"><span style="color:#7EE787">  "success"</span><span style="color:#E6EDF3">: </span><span style="color:#79C0FF">true</span><span style="color:#E6EDF3">,</span></span>
@@ -331,7 +331,7 @@
 <p>Each item in <code>results</code> has the same fields as a <a href="/docs/api/verify-single/">single verification</a> result (shortened in this example). <code>process_time</code> is in milliseconds.</p>
 <p><code>deliverability_buckets</code> groups the results: <code>strict_deliverable</code> is valid plus role, <code>usable_with_catchall</code> adds catch-all, <code>not_deliverable</code> is invalid plus disposable, and <code>unknown</code> counts the unknown results. <code>anti_verified</code> and <code>transient_failure</code> are subsets of <code>unknown</code>.</p>
 <p>The response can also include <code>retryable_emails</code> (addresses worth retrying with <code>force_refresh</code>), <code>deferred_emails</code> and <code>retry_after_seconds</code>. They are omitted when empty.</p>
-<p>If one result in a batch looks wrong, you can <a href="https://billionverify.com/email-verifier">verify a suspicious address</a> on its own in the free single-address tool.</p>
+<p>If one result in a batch looks wrong, you can <a href="https://billionverify.com/email-checker">recheck a suspicious address in the browser</a> and compare the format, domain and disposable results.</p>
 </div>
     </article>
 

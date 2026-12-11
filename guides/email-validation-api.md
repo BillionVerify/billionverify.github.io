@@ -21,7 +21,7 @@ Syntax comes first. It rejects malformed input but proves nothing about the mail
 
 ### Risk signals
 
-Risk signals sit on top. These flag disposable addresses, role accounts such as info@ and catch-all domains that accept any address. AWS SES, for comparison, returns HIGH, MEDIUM or LOW verdicts with flags for role addresses and disposable domains, as described in BillionVerify's guide. The [BillionVerify Email Verifier](https://billionverify.com/email-verifier) shows these flags for a single address with no sign-up, which helps when you want to see a role or catch-all address before you write rules.
+Risk signals sit on top. These flag disposable addresses, role accounts such as info@ and catch-all domains that accept any address. AWS SES, for comparison, returns HIGH, MEDIUM or LOW verdicts with flags for role addresses and disposable domains, as described in BillionVerify's guide. The [free checker on BillionVerify's website](https://billionverify.com/email-checker) flags disposable domains and role addresses such as info@ with no sign-up, which helps when you want to see them before you write rules. Catch-all detection runs in a free account.
 
 ## What does each status mean?
 
@@ -42,7 +42,7 @@ Do not collapse unknown into invalid. Corporate servers often greylist or rate-l
 
 ## Should you use real-time or bulk validation?
 
-Real-time validation runs on one address inside a user request, so it has a strict time budget. Call it from your backend, validate on submit and not on every keystroke, and keep the API key off the browser. Bulk validation runs on a whole list in the background, for cleaning a CRM or a list before a campaign. Most teams use both. Before you integrate, you can try [a free email address checker](https://billionverify.com/email-checker) that shows the same kind of result for one address.
+Real-time validation runs on one address inside a user request, so it has a strict time budget. Call it from your backend, validate on submit and not on every keystroke, and keep the API key off the browser. Bulk validation runs on a whole list in the background, for cleaning a CRM or a list before a campaign. Most teams use both. Before you integrate, you can [try a few addresses in the browser checker](https://billionverify.com/email-checker) and see how format, domain and disposable problems show up.
 
 BillionVerify documents [POST /verify/bulk](/docs/api/verify-bulk/) for up to 50 addresses per request, and [POST /verify/file](/docs/api/upload-file/) for CSV, TXT or XLSX files. Webhooks announce when a file job completes. A separate [disposable-only endpoint](/docs/api/disposable-check/) answers one question and does not use credits.
 

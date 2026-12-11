@@ -8,7 +8,7 @@ Canonical page: https://billionverify.github.io/docs/sdks/python/
 
 The Python SDK has a synchronous client (`BillionVerify`) and an asynchronous client (`AsyncBillionVerify`), both built on `httpx`. It requires Python 3.8 or later.
 
-To [check if an address will bounce](https://billionverify.com/email-checker) before you write the call, the free page checks one address with no account.
+To [check if addresses look deliverable](https://billionverify.com/email-checker) before you write the call, paste them into the free page. It needs no account.
 
 ## Installation
 
@@ -330,7 +330,7 @@ client = BillionVerify(
 )
 ```
 
-When a script result surprises you, check the address in [BillionVerify's no-sign-up verifier](https://billionverify.com/email-verifier) and compare the status.
+When a script result surprises you, check the address in [BillionVerify's checker without an account](https://billionverify.com/email-checker) and compare the format, domain and disposable results.
 
 ## Framework Integration
 

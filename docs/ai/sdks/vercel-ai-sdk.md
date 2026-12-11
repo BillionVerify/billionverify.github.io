@@ -197,7 +197,7 @@ export const verifyEmailsBulkTool = tool({
 });
 ```
 
-When a bulk result looks off, [verify an address from an export](https://billionverify.com/email-verifier) by itself in the free verifier.
+When a bulk result looks off, [check an export in the free checker](https://billionverify.com/email-checker) and compare the format, domain and disposable results.
 
 ## Complete Example
 

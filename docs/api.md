@@ -6,7 +6,7 @@ Canonical page: https://billionverify.github.io/docs/api/
 
 The BillionVerify API is a REST API for single email verification, synchronous batch checks, asynchronous file jobs, credit balance and webhooks. Use HTTPS for all requests.
 
-Before you send your first request, you can try one address by hand on [BillionVerify's checker page](https://billionverify.com/email-checker).
+Before you send your first request, you can try some addresses by hand on [BillionVerify's checker page](https://billionverify.com/email-checker). It is free and needs no sign-up.
 
 ## Base URL
 
@@ -111,4 +111,4 @@ Error responses use the same envelope. `code` is a numeric string, and `error.co
 
 See [Status and Error Codes](/docs/api/errors/) for the full list.
 
-To [check that an address is valid](https://billionverify.com/email-verifier) by hand and compare it with the API output, paste it into the free single-address verifier.
+To compare the API output with a manual run, [check a short list in your browser](https://billionverify.com/email-checker). The page covers syntax, domain mail records, disposable domains and role names; SMTP mailbox checks and catch-all detection need a free account.

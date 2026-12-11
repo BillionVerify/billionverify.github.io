@@ -248,7 +248,7 @@
 <span class="line"><span style="color:#7EE787">  "reason"</span><span style="color:#E6EDF3">: </span><span style="color:#A5D6FF">"smtp_deliverable"</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
 <p>Reasons are stable string identifiers — you can use them directly in filtering rules or downstream conditional logic.</p>
-<p>To see how an address gets its status, run it through <a href="https://billionverify.com/email-checker">BillionVerify’s email risk check</a> on the website.</p>
+<p>The <a href="https://billionverify.com/email-checker">website checker for up to 1,000 addresses</a> tests syntax, domain mail records, disposable domains and role names with no sign-up. Statuses such as <code>catchall</code> come from the SMTP check, which runs in a free account.</p>
 <h2 id="how-each-mailbox-type-is-verified">How each mailbox type is verified</h2>
 <p>The reason you get depends on how the recipient’s provider can be checked:</p>
 <ul>
@@ -259,7 +259,7 @@
 <li><strong>Apple iCloud, Proton, and Tuta</strong> allow no reliable check, so their addresses always return <code>unknown</code> with <code>smtp_unverifiable</code>.</li>
 </ul>
 <p>Results with <code>status: "unknown"</code> are never billed, whatever the reason. Addresses with <code>invalid_syntax</code> are never billed either.</p>
-<p>To watch <a href="https://billionverify.com/email-verifier">BillionVerify’s live SMTP check</a> work on one address by hand, use the free verifier page.</p>
+<p>To test a list for syntax, domain and disposable problems before you spend any credits, <a href="https://billionverify.com/email-checker">paste it into the free checker</a>. It needs no account or credit card.</p>
 <h2 id="reasons-by-status">Reasons by status</h2>
 <h3 id="valid">Valid</h3>
 <p>Emails with <code>status: "valid"</code> are confirmed deliverable.</p>

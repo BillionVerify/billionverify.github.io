@@ -244,7 +244,7 @@
 </blockquote>
 <p><strong>Source code:</strong> <a href="https://github.com/BillionVerify/billionverify-java">github.com/BillionVerify/billionverify-java</a></p>
 <p>The Java SDK is a small client built on OkHttp and Jackson. Responses are Java records. All methods are blocking and throw the checked <code>BillionVerifyException</code>. The SDK has no Spring Boot starter; the Spring Boot section below shows how to register the client as a bean yourself.</p>
-<p>For a one-off look at an address, <a href="https://billionverify.com/email-checker">billionverify.com’s checker</a> needs no sign-up.</p>
+<p>For a one-off look at a few addresses, <a href="https://billionverify.com/email-checker">billionverify.com’s checker</a> needs no sign-up.</p>
 <h2 id="installation">Installation</h2>
 <p>The Java SDK is not published to a package registry. Build it from <a href="https://github.com/BillionVerify/billionverify-java">source on GitHub</a>, then add it to your project.</p>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">git</span><span style="color:#A5D6FF"> clone</span><span style="color:#A5D6FF"> https://github.com/BillionVerify/billionverify-java.git</span></span>
@@ -564,7 +564,7 @@
 <span class="line"><span style="color:#E6EDF3">    System.err.</span><span style="color:#D2A8FF">println</span><span style="color:#E6EDF3">(</span><span style="color:#A5D6FF">"API error: "</span><span style="color:#FF7B72"> +</span><span style="color:#E6EDF3"> e.</span><span style="color:#D2A8FF">getMessage</span><span style="color:#E6EDF3">());</span></span>
 <span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
 <p>The SDK retries 429, 500, 502 and 503 responses with exponential backoff before it throws. <code>retries</code> is the maximum number of attempts, including the first one.</p>
-<p>You can also <a href="https://billionverify.com/email-verifier">check that an address will not bounce</a> by hand in the free verifier, which is handy when you debug a Spring Boot flow.</p>
+<p>When you debug a Spring Boot flow, you can also <a href="https://billionverify.com/email-checker">paste a failing address into the web checker</a> to see whether its format, domain or disposable flags explain the result.</p>
 <h3 id="custom-exception-handler">Custom Exception Handler</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="java"><code><span class="line"><span style="color:#FF7B72">public</span><span style="color:#FF7B72"> class</span><span style="color:#FFA657"> VerificationService</span><span style="color:#E6EDF3"> {</span></span>
 <span class="line"><span style="color:#FF7B72">    private</span><span style="color:#FF7B72"> final</span><span style="color:#E6EDF3"> BillionVerifyClient</span><span style="color:#E6EDF3"> client;</span></span>

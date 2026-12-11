@@ -8,7 +8,7 @@ Canonical page: https://billionverify.github.io/docs/sdks/typescript/
 
 The TypeScript SDK is the Node.js SDK. It is written in TypeScript and ships its own type definitions, so there is nothing extra to install.
 
-For a quick look at the risk flags on one address, use the [email risk checker](https://billionverify.com/email-checker) on the website.
+For a quick look at the disposable and role flags, use the [email risk checker](https://billionverify.com/email-checker) on the website.
 
 > The TypeScript SDK shares the same package as the Node.js SDK. It requires Node.js 18 or later.
 
@@ -40,7 +40,7 @@ console.log(result.status); // Type: 'valid' | 'invalid' | 'unknown' | 'risky' |
 
 The package exports these types: `BillionVerifyConfig`, `VerifyOptions`, `VerifyResponse`, `VerificationStatus`, `DomainReputation`, `BatchVerifyOptions`, `BatchVerifyResponse`, `BatchVerifyResultItem`, `FileUploadOptions`, `FileUploadResponse`, `FileJobStatusOptions`, `FileJobStatusResponse`, `FileJobResultsOptions`, `CreditsResponse`, `WebhookConfig`, `WebhookEvent`, `Webhook`, `WebhookPayload`, `HealthCheckResponse`, `ApiError` and `ApiResponse`.
 
-To see the values behind those types, [verify an address you typed by hand](https://billionverify.com/email-verifier) in the free verifier and read its status.
+To see the values behind those types, [check an address you typed by hand](https://billionverify.com/email-checker) in the free checker and read its flags.
 
 ### Client Options
 

@@ -18,7 +18,7 @@ The `reason` field appears in verification responses alongside the `status` fiel
 
 Reasons are stable string identifiers — you can use them directly in filtering rules or downstream conditional logic.
 
-To see how an address gets its status, run it through [BillionVerify's email risk check](https://billionverify.com/email-checker) on the website.
+The [website checker for up to 1,000 addresses](https://billionverify.com/email-checker) tests syntax, domain mail records, disposable domains and role names with no sign-up. Statuses such as `catchall` come from the SMTP check, which runs in a free account.
 
 ## How each mailbox type is verified
 
@@ -32,7 +32,7 @@ The reason you get depends on how the recipient's provider can be checked:
 
 Results with `status: "unknown"` are never billed, whatever the reason. Addresses with `invalid_syntax` are never billed either.
 
-To watch [BillionVerify's live SMTP check](https://billionverify.com/email-verifier) work on one address by hand, use the free verifier page.
+To test a list for syntax, domain and disposable problems before you spend any credits, [paste it into the free checker](https://billionverify.com/email-checker). It needs no account or credit card.
 
 ## Reasons by status
 

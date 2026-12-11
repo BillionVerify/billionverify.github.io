@@ -244,7 +244,7 @@
 </blockquote>
 <p><strong>Source code:</strong> <a href="https://github.com/BillionVerify/billionverify-node">github.com/BillionVerify/billionverify-node</a></p>
 <p>The Node.js SDK is a small TypeScript client for the BillionVerify API. It requires Node.js 18 or later (it uses the built-in <code>fetch</code>) and ships both ESM and CommonJS builds with type definitions.</p>
-<p>To <a href="https://billionverify.com/email-checker">check whether a contact’s email still works</a> before you script it, use the free page for one address.</p>
+<p>To <a href="https://billionverify.com/email-checker">check a list of contacts in one go</a> before you script it, paste up to 1,000 addresses into the free checker page.</p>
 <h2 id="installation">Installation</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">npm</span><span style="color:#A5D6FF"> install</span><span style="color:#A5D6FF"> billionverify-sdk</span></span>
 <span class="line"><span style="color:#8B949E"># or</span></span>
@@ -498,7 +498,7 @@
 <span class="line"><span style="color:#E6EDF3">  apiKey: process.env.</span><span style="color:#79C0FF">BV_API_KEY</span><span style="color:#E6EDF3">,</span></span>
 <span class="line"><span style="color:#E6EDF3">  retries: </span><span style="color:#79C0FF">5</span><span style="color:#E6EDF3">, </span><span style="color:#8B949E">// Up to 5 attempts for retryable errors</span></span>
 <span class="line"><span style="color:#E6EDF3">});</span></span></code></pre>
-<p>For a manual comparison of one address with your script’s output, use an <a href="https://billionverify.com/email-verifier">SMTP email verifier</a> on the website.</p>
+<p>To compare your script’s output with the website, paste the same addresses into <a href="https://billionverify.com/email-checker">an email list checker with no sign-up</a>. The format, domain and disposable results should match; the SMTP result needs a free account.</p>
 <h2 id="framework-integration">Framework Integration</h2>
 <h3 id="expressjs">Express.js</h3>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#FF7B72">import</span><span style="color:#E6EDF3"> express </span><span style="color:#FF7B72">from</span><span style="color:#A5D6FF"> 'express'</span><span style="color:#E6EDF3">;</span></span>
