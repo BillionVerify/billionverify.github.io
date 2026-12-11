@@ -50,4 +50,4 @@ On cost, a single check normally uses 1 credit. Unknown results and syntax failu
 
 ## Original article
 
-- [Email Validation API: Secure Signups, Lower Bounces](https://billionverify.com/blog/email-validation-api)
+- [Email Verification API: Why Use One, With Tested Code](https://billionverify.com/blog/why-use-email-verification-api)
