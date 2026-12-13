@@ -8,7 +8,7 @@ Canonical page: https://billionverify.github.io/docs/sdks/go/
 
 The Go SDK is a small client built on the standard library only (`net/http`). It requires Go 1.21 or later, and every call takes a `context.Context`. The client is safe to share between goroutines.
 
-If you want to [check addresses from a lead list](https://billionverify.com/email-checker) before you write Go code for it, the free checker page takes up to 1,000 addresses at a time.
+If you want to [check addresses from a lead list](https://billionverify.com/email-checker) before you write Go code for it, the free checker page takes up to 1,000 addresses at a time, with unlimited runs.
 
 ## Installation
 

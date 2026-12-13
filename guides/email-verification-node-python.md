@@ -43,7 +43,7 @@ For many addresses, BillionVerify documents [POST /verify/bulk](/docs/api/verify
 
 Set a timeout on every call. When it fires, or when the result is unknown or catchall, let the user through, store a flag and re-check later. Block only clear failures, such as invalid syntax or a domain with no mail records. Unknown results cost nothing in BillionVerify, and neither do syntax failures.
 
-Test with mocked HTTP responses so unit tests never spend credits. Log outcomes, response times and error rates, and alert on a spike in authentication failures. A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month. When a test case needs a real address to compare against, [a free online checker for up to 1,000 addresses](https://billionverify.com/email-checker) gives you a reference result for the format, domain and disposable checks.
+Test with mocked HTTP responses so unit tests never spend credits. Log outcomes, response times and error rates, and alert on a spike in authentication failures. A BillionVerify account gets 20 free credits on each day you sign in, up to 600 a month. When a test case needs a real address to compare against, [a free online checker with unlimited runs of up to 1,000 addresses](https://billionverify.com/email-checker) gives you a reference result for the format, domain and disposable checks.
 
 ## Original article
 

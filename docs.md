@@ -19,7 +19,7 @@ To see what the checks look at before you write any code, [try the free checker 
 - **Unknown results are free** - You are not charged when a check cannot reach a definite answer
 - **Disposable check** - `/verify/disposable` is a free domain lookup
 
-The website's [list checker for up to 1,000 addresses](https://billionverify.com/email-checker) tests format, domain mail records, disposable domains, role names and typos. It does not email anyone or store your list.
+The website's [list checker, unlimited runs of up to 1,000 addresses](https://billionverify.com/email-checker) tests format, domain mail records, disposable domains, role names and typos. It does not email anyone or store your list.
 
 ## Quick Example
 

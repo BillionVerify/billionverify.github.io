@@ -30,7 +30,7 @@ Sending more than 50 emails returns HTTP `400` with code `3103`. Use [file uploa
 
 Billing is the same as for single verification: `unknown` results, addresses with invalid syntax and known disposable domains are not charged. Disposable domains are charged only when you explicitly send `check_smtp: true` and the SMTP check returns a definite result. Every other status costs 1 credit.
 
-Use the free web page to [test addresses before the first send](https://billionverify.com/email-checker) when you want a quick result without building a batch. It takes up to 1,000 addresses per paste.
+Use the free web page to [test addresses before the first send](https://billionverify.com/email-checker) when you want a quick result without building a batch. It takes up to 1,000 addresses per paste, with unlimited pastes.
 
 ## Response
 

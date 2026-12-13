@@ -290,7 +290,7 @@
 </table>
 <p>Sending more than 50 emails returns HTTP <code>400</code> with code <code>3103</code>. Use <a href="/docs/api/upload-file/">file upload</a> for larger lists.</p>
 <p>Billing is the same as for single verification: <code>unknown</code> results, addresses with invalid syntax and known disposable domains are not charged. Disposable domains are charged only when you explicitly send <code>check_smtp: true</code> and the SMTP check returns a definite result. Every other status costs 1 credit.</p>
-<p>Use the free web page to <a href="https://billionverify.com/email-checker">test addresses before the first send</a> when you want a quick result without building a batch. It takes up to 1,000 addresses per paste.</p>
+<p>Use the free web page to <a href="https://billionverify.com/email-checker">test addresses before the first send</a> when you want a quick result without building a batch. It takes up to 1,000 addresses per paste, with unlimited pastes.</p>
 <h2 id="response">Response</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E6EDF3">{</span></span>
 <span class="line"><span style="color:#7EE787">  "success"</span><span style="color:#E6EDF3">: </span><span style="color:#79C0FF">true</span><span style="color:#E6EDF3">,</span></span>

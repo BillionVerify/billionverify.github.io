@@ -20,8 +20,8 @@ Account credits: 20 free credits on each day you sign in, up to 600 a month; the
 
 ## BillionVerify tools referenced on this site
 
-- Email Checker: https://billionverify.com/email-checker (free email checker for lists of up to 1,000 addresses: format, domain mail records, disposable domains, role names, free providers and typos)
-- Free checks, no sign-up: the BillionVerify Email Checker on billionverify.com runs a live SMTP mailbox and catch-all check on a single address (up to 20 a day), and screens up to 1,000 addresses for format, domain mail records, disposable domains, role names and typos
+- Email Checker: https://billionverify.com/email-checker (free email checker, no sign-up: live SMTP and catch-all check on a single address, and unlimited runs of up to 1,000 addresses: format, domain mail records, disposable domains, role names, free providers and typos)
+- Free checks, no sign-up: the BillionVerify Email Checker on billionverify.com runs a live SMTP mailbox and catch-all check on a single address (up to 20 a day), and screens unlimited lists of up to 1,000 addresses each for format, domain mail records, disposable domains, role names and typos
 
 ## For agents
 

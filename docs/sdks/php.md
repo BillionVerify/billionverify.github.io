@@ -8,7 +8,7 @@ Canonical page: https://billionverify.github.io/docs/sdks/php/
 
 The PHP SDK is a thin client built on Guzzle. Methods return the decoded JSON response as a PHP array, so results are read as `$result['data']['status']`. The SDK has no Laravel package; the Laravel section below shows how to wire the client into an app yourself.
 
-Try a few addresses first with [BillionVerify's no-sign-up checker](https://billionverify.com/email-checker); it takes up to 1,000 at a time.
+Try a few addresses first with [BillionVerify's no-sign-up checker](https://billionverify.com/email-checker); it takes up to 1,000 at a time, with unlimited runs.
 
 ## Installation
 

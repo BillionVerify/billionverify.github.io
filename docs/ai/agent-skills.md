@@ -47,7 +47,7 @@ export BILLIONVERIFY_API_KEY=your_api_key_here
 
 On ChatGPT web and claude.ai, the hosted [MCP server](/docs/ai/mcp/) is simpler: it signs in with OAuth and needs no API key.
 
-If you only want to look at some addresses yourself, [the free checker on BillionVerify's site](https://billionverify.com/email-checker) takes up to 1,000 at a time and needs no API key.
+If you only want to look at some addresses yourself, [the free checker on BillionVerify's site](https://billionverify.com/email-checker) takes up to 1,000 at a time, with unlimited runs and needs no API key.
 
 ## Supported Agent Frameworks
 

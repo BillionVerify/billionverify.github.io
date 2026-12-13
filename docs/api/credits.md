@@ -8,7 +8,7 @@ Get the current credit balance for the account that owns the API key.
 GET /credits
 ```
 
-If you want to look at some addresses before a large run, [BillionVerify's free checker for lists](https://billionverify.com/email-checker) tests up to 1,000 of them without a sign-up and without spending credits.
+If you want to look at some addresses before a large run, [BillionVerify's free checker for lists](https://billionverify.com/email-checker) tests up to 1,000 of them per run, with unlimited runs, without a sign-up and without spending credits.
 
 ## Response
 
@@ -38,4 +38,4 @@ If you want to look at some addresses before a large run, [BillionVerify's free 
 | `credits_added` | Total credits added |
 | `last_updated` | Last update time of the balance record |
 
-To spot-check addresses outside the API, [check addresses without spending credits](https://billionverify.com/email-checker) in the web checker. It is free and takes up to 1,000 addresses per paste.
+To spot-check addresses outside the API, [check addresses without spending credits](https://billionverify.com/email-checker) in the web checker. It is free and takes up to 1,000 addresses per paste, with unlimited pastes.

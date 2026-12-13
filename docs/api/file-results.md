@@ -38,4 +38,4 @@ curl -L -o filtered-results.csv \
   -H "BV-API-KEY: sk_xxx"
 ```
 
-For a quick second look at a few addresses from the file, open [BillionVerify's checker for a second look](https://billionverify.com/email-checker). It takes up to 1,000 addresses per paste.
+For a quick second look at a few addresses from the file, open [BillionVerify's checker for a second look](https://billionverify.com/email-checker). It takes up to 1,000 addresses per paste, with unlimited pastes.

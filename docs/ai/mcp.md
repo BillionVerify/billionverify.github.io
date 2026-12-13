@@ -63,7 +63,7 @@ After the connection is approved, you can ask for things like:
 - `Show my recent verification history`
 - `Get a download link for only valid emails from job 36f68e67-ddcb-441a-a407-22f826e72443`
 
-To [spot-check a few addresses](https://billionverify.com/email-checker) before you connect a client, paste them into the free website page. It takes up to 1,000 addresses and needs no sign-up.
+To [spot-check a few addresses](https://billionverify.com/email-checker) before you connect a client, paste them into the free website page. It takes unlimited runs of up to 1,000 addresses and needs no sign-up.
 
 ## Connect From Other MCP Clients
 

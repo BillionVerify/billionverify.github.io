@@ -18,7 +18,7 @@ The `reason` field appears in verification responses alongside the `status` fiel
 
 Reasons are stable string identifiers — you can use them directly in filtering rules or downstream conditional logic.
 
-The [website checker for up to 1,000 addresses](https://billionverify.com/email-checker) tests syntax, domain mail records, disposable domains and role names with no sign-up. Paste a single address and it also runs the live SMTP and catch-all check, which is where statuses such as `catchall` come from, still with no sign-up (up to 20 a day).
+The [website checker, unlimited runs of up to 1,000 addresses](https://billionverify.com/email-checker) tests syntax, domain mail records, disposable domains and role names with no sign-up. Paste a single address and it also runs the live SMTP and catch-all check, which is where statuses such as `catchall` come from, still with no sign-up (up to 20 a day).
 
 ## How each mailbox type is verified
 
