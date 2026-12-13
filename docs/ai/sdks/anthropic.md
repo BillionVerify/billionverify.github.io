@@ -256,7 +256,7 @@ async function chatWithMultipleTools(userMessage: string) {
 }
 ```
 
-When a tool call returns something unexpected, run the same address through [the BillionVerify Email Checker page](https://billionverify.com/email-checker) and compare the syntax, domain and disposable results. The SMTP part needs a free account.
+When a tool call returns something unexpected, run the same address through [the BillionVerify Email Checker page](https://billionverify.com/email-checker) and compare the syntax, domain and disposable results. A single address also gets the live SMTP check there, with no sign-up.
 
 ### With streaming
 

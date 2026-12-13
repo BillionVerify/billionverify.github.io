@@ -295,7 +295,7 @@
 <li><code>force_refresh</code> defaults to <code>false</code>. Set it to <code>true</code> only when you need a fresh result. A billable result is charged even if a cached one exists.</li>
 <li>Billing: <code>unknown</code> results, addresses with invalid syntax and known disposable domains (without explicit <code>check_smtp: true</code>) are not charged. Every other status costs 1 credit. See <a href="/docs/verification-reasons/">Verification Reasons</a> for <code>reason</code> values.</li>
 </ul>
-<p>The free checker on the BillionVerify site lets you <a href="https://billionverify.com/email-checker">check disposable, role and typo flags without code</a> for a pasted list. The SMTP mailbox check needs a free account.</p>
+<p>The free checker on the BillionVerify site lets you <a href="https://billionverify.com/email-checker">check disposable, role and typo flags without code</a> for a pasted list. A single address also gets the live SMTP mailbox check, with no sign-up (up to 20 a day).</p>
 <h2 id="response">Response</h2>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E6EDF3">{</span></span>
 <span class="line"><span style="color:#7EE787">  "success"</span><span style="color:#E6EDF3">: </span><span style="color:#79C0FF">true</span><span style="color:#E6EDF3">,</span></span>
@@ -451,7 +451,7 @@
 </tr>
 </tbody>
 </table>
-<p>To compare this response with a browser result, <a href="https://billionverify.com/email-checker">check the same address on the website</a>. The free page returns the format, domain mail records, disposable and role flags; SMTP and catch-all results need a free account.</p>
+<p>To compare this response with a browser result, <a href="https://billionverify.com/email-checker">check the same address on the website</a>. The free page returns the format, domain mail records, disposable and role flags, and for a single address the live SMTP and catch-all results too, with no sign-up.</p>
 </div>
     </article>
 

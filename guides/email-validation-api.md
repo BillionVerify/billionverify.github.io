@@ -21,7 +21,7 @@ Syntax comes first. It rejects malformed input but proves nothing about the mail
 
 ### Risk signals
 
-Risk signals sit on top. These flag disposable addresses, role accounts such as info@ and catch-all domains that accept any address. AWS SES, for comparison, returns HIGH, MEDIUM or LOW verdicts with flags for role addresses and disposable domains, as described in BillionVerify's guide. The [free checker on BillionVerify's website](https://billionverify.com/email-checker) flags disposable domains and role addresses such as info@ with no sign-up, which helps when you want to see them before you write rules. Catch-all detection runs in a free account.
+Risk signals sit on top. These flag disposable addresses, role accounts such as info@ and catch-all domains that accept any address. AWS SES, for comparison, returns HIGH, MEDIUM or LOW verdicts with flags for role addresses and disposable domains, as described in BillionVerify's guide. The [free checker on BillionVerify's website](https://billionverify.com/email-checker) flags disposable domains and role addresses such as info@ with no sign-up, which helps when you want to see them before you write rules. Paste a single address and it also runs the live SMTP and catch-all check, still with no sign-up (up to 20 a day).
 
 ## What does each status mean?
 

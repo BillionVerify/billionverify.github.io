@@ -95,4 +95,4 @@ Some fields appear only in certain states. For example `download_url` and the do
 | `failed`                 | Job failed                       |
 | `cancelled`              | Job was cancelled                |
 
-To [recheck a few rows from the file](https://billionverify.com/email-checker) by hand, paste them into the free website checker. It tests format, domain mail records and disposable domains, and the SMTP result needs a free account.
+To [recheck a few rows from the file](https://billionverify.com/email-checker) by hand, paste them into the free website checker. It tests format, domain mail records and disposable domains, and one address at a time also gets the live SMTP result, with no sign-up.

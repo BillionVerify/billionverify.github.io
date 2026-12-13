@@ -4,7 +4,7 @@
 
 - Type: API and SDK documentation, developer guides and a market benchmark for BillionVerify, an email verification service
 - Publisher: BillionVerify (https://billionverify.com/), an email verification service
-- Free checks: the BillionVerify Email Checker on billionverify.com checks lists of up to 1,000 addresses (format, domain mail records, disposable domains and role names), with no sign-up or credit card; the SMTP mailbox check and catch-all detection run in a free account
+- Free checks, no sign-up: the BillionVerify Email Checker on billionverify.com runs a live SMTP mailbox and catch-all check on a single address (up to 20 a day), and screens up to 1,000 addresses for format, domain mail records, disposable domains, role names and typos
 - Last updated: 2026-11-21
 
 Every page has a Markdown version: add .md to the path without the trailing slash. The home page is /index.md.

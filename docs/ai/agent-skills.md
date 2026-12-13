@@ -14,7 +14,7 @@ Syntax and DNS checks alone cannot tell whether a mailbox exists. The BillionVer
 
 Running this yourself needs outbound port 25, which many cloud providers restrict. With the API, the checks run on BillionVerify's servers and your agent only makes an HTTPS call.
 
-To see what the agent will get back, [check an address for disposable and role flags](https://billionverify.com/email-checker) on the website first. The free checker needs no sign-up; the SMTP mailbox check runs in a free account.
+To see what the agent will get back, [check an address for disposable and role flags](https://billionverify.com/email-checker) on the website first. The free checker needs no sign-up, and a single address also gets the live SMTP mailbox check (up to 20 a day).
 
 ## What are Agent Skills?
 

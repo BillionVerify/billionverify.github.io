@@ -69,7 +69,7 @@ All our SDKs provide:
 
 The webhook signature helper in each SDK signs the request body only, while the API also signs the timestamp. See the webhook section of each SDK page for a working verification snippet.
 
-To compare a manual check with SDK output, use [the checker on BillionVerify's website](https://billionverify.com/email-checker), which tests up to 1,000 addresses for format, domain mail records, disposable domains and role names. Mailbox-level SMTP checks need the API or a free account.
+To compare a manual check with SDK output, use [the checker on BillionVerify's website](https://billionverify.com/email-checker), which tests up to 1,000 addresses for format, domain mail records, disposable domains and role names. Paste a single address and it also runs the live SMTP mailbox check, with no sign-up (up to 20 a day).
 
 ## Quick Comparison
 

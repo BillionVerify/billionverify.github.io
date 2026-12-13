@@ -16,7 +16,7 @@ curl -X POST \
 
 ## Try the free checker first
 
-- [BillionVerify Email Checker](https://billionverify.com/email-checker): free email checker for lists of up to 1,000 addresses that tests format, domain mail records, disposable domains and role names, with no sign-up or credit card needed
+- [BillionVerify Email Checker](https://billionverify.com/email-checker): free email checker with no sign-up: a live SMTP mailbox and catch-all check on one address (up to 20 a day), or up to 1,000 addresses screened for format, domain mail records, disposable domains, role names and typos
 
 ## Sections
 

@@ -311,7 +311,7 @@ const client = new BillionVerify({
 });
 ```
 
-To compare your script's output with the website, paste the same addresses into [an email list checker with no sign-up](https://billionverify.com/email-checker). The format, domain and disposable results should match; the SMTP result needs a free account.
+To compare your script's output with the website, paste the same addresses into [an email list checker with no sign-up](https://billionverify.com/email-checker). The format, domain and disposable results should match, and a single address also gets the live SMTP result, with no sign-up.
 
 ## Framework Integration
 

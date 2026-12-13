@@ -111,4 +111,4 @@ Error responses use the same envelope. `code` is a numeric string, and `error.co
 
 See [Status and Error Codes](/docs/api/errors/) for the full list.
 
-To compare the API output with a manual run, [check a short list in your browser](https://billionverify.com/email-checker). The page covers syntax, domain mail records, disposable domains and role names; SMTP mailbox checks and catch-all detection need a free account.
+To compare the API output with a manual run, [check a short list in your browser](https://billionverify.com/email-checker). The page covers syntax, domain mail records, disposable domains and role names, and a single pasted address also gets the live SMTP mailbox and catch-all check, with no sign-up (up to 20 a day).

@@ -61,7 +61,7 @@ curl -s -X POST https://api.billionverify.com/v1/verify/single \
 
 The `is_*` flags are separate from `status`. An address can be `valid` and still have `is_role: true`.
 
-If a result surprises you, paste the same address into [the BillionVerify checker in your browser](https://billionverify.com/email-checker) and compare the format, domain and disposable results. It needs no key, and the SMTP result needs a free account.
+If a result surprises you, paste the same address into [the BillionVerify checker in your browser](https://billionverify.com/email-checker) and compare the format, domain and disposable results. It needs no key or sign-up, and a single address also gets the live SMTP result (up to 20 a day).
 
 ## 5. A small loop for a few addresses
 

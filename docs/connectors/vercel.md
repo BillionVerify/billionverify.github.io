@@ -89,7 +89,7 @@ The same key works for every endpoint.
 - [Verify in bulk](/docs/api/verify-bulk/), up to 50 addresses per request
 - [Upload a file](/docs/api/upload-file/) for a background job
 
-To run the same addresses through the website instead of code, [check addresses without an API key](https://billionverify.com/email-checker). SMTP mailbox checks and catch-all detection need a free account.
+To run the same addresses through the website instead of code, [check addresses without an API key](https://billionverify.com/email-checker). A single address also gets the live SMTP mailbox and catch-all check there, with no sign-up (up to 20 a day).
 
 ## Credits
 
